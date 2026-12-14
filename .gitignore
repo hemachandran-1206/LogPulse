@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Generated datasets
+/datasets/generated/
+/datasets/real-world/
+
+# Benchmark output
+/benchmarks/results/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
